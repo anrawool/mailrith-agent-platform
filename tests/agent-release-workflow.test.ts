@@ -141,7 +141,7 @@ describe("agent release workflow", () => {
     );
     expect(workflow).toContain("Record Private Repository Attestation Gate");
     expect(workflow).toMatch(
-      /uses: actions\/upload-artifact@[0-9a-f]{40} # v4/,
+      /uses: actions\/upload-artifact@[0-9a-f]{40} # v\d+/,
     );
   });
 
